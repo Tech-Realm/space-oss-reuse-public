@@ -15,7 +15,7 @@ Goal: We notice when an upstream we rely on changes licence (e.g. NocoDB 2026, R
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L1 executed · 1/1 via gh-cli · reliability 1/1
+- checks: L2 test-verified · 1/1 via gh-cli · reliability 7/7
 
 ### oss-index 1.0.0
 
@@ -27,5 +27,5 @@ Goal: For any need we get a short, ranked list of reusable open-source projects 
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L1 executed · 2/2 via gh-cli · reliability 1/1
+- checks: L2 test-verified · 2/2 via gh-cli · reliability 7/7
 <!-- lp:generated:end -->

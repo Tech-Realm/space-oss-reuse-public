@@ -9,8 +9,8 @@
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
-| [audit-upstream-licences](audit-upstream-licences/) | 1.0.0 | Audit the upstream licences recorded in pack.yaml files against GitHub's current values and report drift | - | L1 executed · 1/1 via gh-cli · reliability 1/1 |
-| [oss-index](oss-index/) | 1.0.0 | Given a need (e.g. 'open-source CRM with WhatsApp'), find open-source candidates and rank them by licence, stars, activity, releases and self-host ease | - | L1 executed · 2/2 via gh-cli · reliability 1/1 |
+| [audit-upstream-licences](audit-upstream-licences/) | 1.0.0 | Audit the upstream licences recorded in pack.yaml files against GitHub's current values and report drift | - | L2 test-verified · 1/1 via gh-cli · reliability 7/7 |
+| [oss-index](oss-index/) | 1.0.0 | Given a need (e.g. 'open-source CRM with WhatsApp'), find open-source candidates and rank them by licence, stars, activity, releases and self-host ease | - | L2 test-verified · 2/2 via gh-cli · reliability 7/7 |
 
 Keys this space uses (names only; values stay in each user's vault): none
 
