@@ -1,0 +1,33 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 8.82
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:27:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "gh-cli",
+        "run": "r_0f9cb3b54c",
+        "secs": 8.82
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 1,
+      "total": 1
+    },
+    "route": "gh-cli",
+    "run": "r_0f9cb3b54c",
+    "secs": 8.82,
+    "total": 2
+  }
+}

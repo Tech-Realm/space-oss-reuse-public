@@ -1,0 +1,6 @@
+refs:
+  - {url: "https://docs.github.com/en/rest/search/search#search-repositories", rights: "public docs, referenced"}
+  - {url: "https://github.com/awesome-selfhosted/awesome-selfhosted", rights: "public docs, referenced"}
+  - {url: "https://spdx.org/licenses/", rights: "public docs, referenced"}
+  - {url: "https://choosealicense.com/licenses/", rights: "public docs, referenced"}
+  - {url: "https://github.com/awesome-selfhosted/awesome-selfhosted", rights: "upstream NOASSERTION, referenced not copied"}

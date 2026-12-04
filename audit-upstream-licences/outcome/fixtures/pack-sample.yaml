@@ -1,0 +1,5 @@
+name: sample
+upstream:
+  - {repo: "https://github.com/example/stable", license: MIT, version: "1.0"}
+  - {repo: "https://github.com/example/changed", license: AGPL-3.0, version: "2.0"}
+  - {repo: "https://github.com/example/opencore", license: NOASSERTION, license_flag: open-core, version: "3.0"}

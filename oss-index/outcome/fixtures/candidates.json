@@ -1,0 +1,7 @@
+[
+ {"repo": "example/crm-permissive", "license": "MIT", "stars": 12000, "pushed_at": "2026-11-28T00:00:00Z", "release_at": "2026-11-01T00:00:00Z", "compose": true, "archived": false},
+ {"repo": "example/crm-agpl", "license": "AGPL-3.0", "stars": 40000, "pushed_at": "2026-12-01T00:00:00Z", "release_at": "2026-11-20T00:00:00Z", "compose": true, "archived": false},
+ {"repo": "example/crm-unknown", "license": "NOASSERTION", "stars": 60000, "pushed_at": "2026-12-02T00:00:00Z", "release_at": "2026-11-25T00:00:00Z", "compose": true, "archived": false},
+ {"repo": "example/crm-stale", "license": "Apache-2.0", "stars": 3000, "pushed_at": "2024-01-10T00:00:00Z", "release_at": "2023-12-01T00:00:00Z", "compose": false, "dockerfile": true, "archived": false},
+ {"repo": "example/crm-archived", "license": "MIT", "stars": 9000, "pushed_at": "2025-01-01T00:00:00Z", "archived": true}
+]

@@ -1,0 +1,10 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: offline-scoring-and-flags
+    run: "python3 code/oss_index.py score outcome/fixtures/candidates.json --now 2026-12-04 --json | python3 -c \"import json,sys;r=json.load(sys.stdin);print(r[0]['repo'],r[-1]['flags'],[x['repo'] for x in r if any('copyleft-network' in f for f in x['flags'])])\""
+    expect_stdout: "example/crm-permissive ['archived'] ['example/crm-agpl']"
+  - name: live-github-search
+    run: "python3 code/oss_index.py search 'open-source CRM' --n 3 --no-awesome"
+    expect_regex: "^score"
+    timeout: 120
+    network: true
