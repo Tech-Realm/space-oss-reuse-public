@@ -1,0 +1,5 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: drift-detected-offline
+    run: "python3 code/oss_index.py audit outcome/fixtures/pack-sample.yaml --live outcome/fixtures/live-licences.json"
+    expect_regex: "DRIFT 1"

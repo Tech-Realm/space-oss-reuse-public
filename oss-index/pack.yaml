@@ -1,0 +1,39 @@
+name: oss-index
+version: 1.0.0
+category: enterprise
+summary: "Given a need (e.g. 'open-source CRM with WhatsApp'), find open-source candidates and rank them by licence, stars, activity, releases and self-host ease"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: tested
+public_candidate: true
+level: L2
+verification: L2
+outcome_id: find-open-source
+outcome: "For any need we get a short, ranked list of reusable open-source projects with licence risks flagged, in under a minute."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "offline-scoring-and-flags; live-github-search"
+evidence: "outcome/results.json (run r_0f9cb3b54c, route gh-cli, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~8.82s local compute per run, API $0 (free route gh-cli)"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Linux expected to work, untested"
+upstream:
+  - {repo: "https://github.com/awesome-selfhosted/awesome-selfhosted", license: "NOASSERTION", version: "1.0.0", license_detail: "CC BY-SA 3.0 list data", license_flag: "attribution-sharealike (data only)"}
+routes:
+  - id: gh-cli
+    cost: free
+    run: "python3 code/oss_index.py search \"<need>\""
+    needs: {tools: [gh, python3], env: []}
+    note: "uses the logged-in gh token's rate limit"
+  - id: public-api
+    cost: free
+    run: "python3 code/oss_index.py search \"<need>\""
+    needs: {tools: [python3], env: []}
+    note: "unauthenticated, 10 searches/min"
+paid_required: false
+own_route: gh-cli
+authored_by: agent:content

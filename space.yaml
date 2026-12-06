@@ -1,0 +1,9 @@
+id: oss-reuse-public
+title: "Open-source reuse (find, score, audit upstreams) (public packs)"
+category: enterprise
+category_title: "Enterprise & templates"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the oss-reuse space: 2 complete public packs."
+license: MIT
+env: []

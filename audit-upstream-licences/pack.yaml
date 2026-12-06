@@ -1,0 +1,31 @@
+name: audit-upstream-licences
+version: 1.0.0
+category: enterprise
+summary: "Audit the upstream licences recorded in pack.yaml files against GitHub's current values and report drift"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: tested
+public_candidate: true
+level: L2
+verification: L2
+outcome_id: audit-upstream-licences
+outcome: "We notice when an upstream we rely on changes licence (e.g. NocoDB 2026, Redis 8) before it bites a client project."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "drift-detected-offline"
+evidence: "outcome/results.json (run r_b03c2dd80b, route gh-cli, 2026-12-04; 1 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.15s local compute per run, API $0 (free route gh-cli)"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Linux expected to work, untested"
+routes:
+  - id: gh-cli
+    cost: free
+    run: "python3 code/oss_index.py audit */pack.yaml"
+    needs: {tools: [gh, python3], env: []}
+paid_required: false
+own_route: gh-cli
+authored_by: agent:content
